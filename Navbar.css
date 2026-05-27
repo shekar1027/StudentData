@@ -1,0 +1,10 @@
+.main{
+    background-color: aqua;
+}
+ul{
+    display: inline-flex;
+    list-style: none;
+}
+li{
+    padding: 50px;
+}
